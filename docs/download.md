@@ -8,6 +8,14 @@ The latest version of Viewr is available on GitHub Releases.
 
 Each release contains `Viewr-<version>.dmg`, signed with an Apple Developer ID certificate and notarized by Apple, and its SHA-256 checksum.
 
+With [Homebrew](https://brew.sh):
+
+```bash
+brew install --cask shaman-rostov/tap/viewr
+```
+
+Homebrew checks the DMG against the same SHA-256 before installing it.
+
 ---
 
 ## System Requirements

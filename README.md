@@ -22,4 +22,10 @@ Requires **macOS 12.0+** (Monterey or newer), on Apple silicon or Intel.
 
 Get the latest `Viewr-<version>.dmg` from [GitHub Releases](https://github.com/shaman-rostov/Viewr/releases). It is signed with Developer ID and notarized by Apple. See [Installation](docs/installation.md).
 
+Or install it with [Homebrew](https://brew.sh):
+
+```bash
+brew install --cask shaman-rostov/tap/viewr
+```
+
 See [docs](docs/index.md) for the full documentation, and the [Privacy Policy](https://shinkarenko.eu/projects/viewr/privacy/).

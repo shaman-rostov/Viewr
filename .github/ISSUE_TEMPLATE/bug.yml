@@ -1,0 +1,56 @@
+name: Bug report
+description: A file does not open or show correctly, or Viewr misbehaves
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug.
+        For security vulnerabilities, please follow the [security policy](../../security/policy) instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a folder with ...
+        2. Select ...
+        3. Press ...
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File type
+      description: The extension of the file that was open (for example .heic, .pdf, .mkv). Attach a sample file if you can share it.
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did you get Viewr?
+      options:
+        - GitHub Releases
+        - Mac App Store
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Viewr version
+      description: Viewr → About Viewr
+      placeholder: "1.0.0 (17)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac model
+      placeholder: "macOS 15.1, MacBook Air M2"
+    validations:
+      required: true
